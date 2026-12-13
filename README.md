@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hola, soy Thiago Sosa
+# Hola, soy Thiago Sosa 👋
 
 **Profesorado en Informática · Ciberseguridad · Desarrollo · Soporte Técnico**
 
