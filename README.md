@@ -1,7 +1,5 @@
 <div align="center">
-
-<sub>`retr0Sys` · Salto, Uruguay</sub>
-
+  
 # Hola, soy Thiago Sosa
 
 **Profesorado en Informática · Ciberseguridad · Desarrollo · Soporte Técnico**
